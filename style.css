@@ -67,11 +67,17 @@ h2, h3 {
 
 /* Home */
 #home {
-    height: 80vh;
+    height: 90vh;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
+}
+
+#home img {
+    border-radius: 100%;
+    width: 17rem;
+    margin-bottom: 1%;
 }
 
 .card-home h1 {
@@ -94,6 +100,10 @@ h2, h3 {
     box-shadow: 0 4px 20px rgba(0,0,0,0.03);
     max-width: 800px;
     margin: 0 auto;
+}
+
+.about-title {
+    font-size: 30px;
 }
 
 /* Skills Grid */
@@ -163,16 +173,21 @@ button:hover {
 }
 
 /* Experiência */
+.experience {
+    width: 50%;
+    display: flex;
+}
+
 .exp-main {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 10rem;
+    justify-self: center;
 }
 
 .exp-main > div {
     padding-left: 2rem;
     border-left: 2px solid var(--primary-color);
-    position: relative;
 }
 
 .exp-main h4 {
@@ -190,4 +205,66 @@ button:hover {
     .card-home h1 { font-size: 2rem; }
     section { padding: 80px 5% 40px; }
     nav { gap: 1rem; }
+}
+
+/* Footer */
+footer {
+    background-color: var(--bg-color); /* Cor de fundo escura elegante */
+    color: var(--text-main);
+    padding: 30px 20px 10px 20px;
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.2rem;
+}
+
+.footer-info p {
+    margin: 0;
+    color: var(--text-main);
+    font-size: 0.9rem;
+}
+
+.footer-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid var(--text-main);
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 0.8rem;
+    color: var(--text-main);
+}
+
+/* Ajuste básico para telas menores */
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-links a {
+        margin: 0 10px;
+    }
 }
